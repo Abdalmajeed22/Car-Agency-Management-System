@@ -1,0 +1,28 @@
+Audi
+Q7 2021 Black 55000
+A4 2020 Red 39000
+BMW
+X5 2023 Silver 60000
+X5 2022 White 58000
+3Series 2021 Blue 41000
+Chevrolet
+Camaro 2021 Blue 30000
+Ford
+F-150 2021 Gray 35000
+Honda
+Accord 2020 White 26000
+Kia
+Sportage 2022 Red 22000
+K3 2017 White 15000
+Mercedes
+C200 2024 Pink 99000
+C-Class 2021 Silver 42000
+G500 2020 White 59000
+Skoda
+Tesla
+Toyota
+Camry 2020 Red 24000
+Corolla 2020 White 20000
+Corolla 2019 Blue 18000
+Volks-Wagen
+
